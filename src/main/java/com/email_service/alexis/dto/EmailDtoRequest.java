@@ -1,0 +1,23 @@
+package com.email_service.alexis.dto;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import lombok.Builder;
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+@Builder
+public class EmailDtoRequest {
+
+    @Email(message = "Invalid email format")
+    private String to;
+
+    @NotBlank(message = "Subject cannot be blank")
+    private String subject;
+
+    @NotBlank(message = "Body cannot be blank")
+    private String body;
+
+}
