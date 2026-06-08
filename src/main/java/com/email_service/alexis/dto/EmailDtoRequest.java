@@ -21,3 +21,4 @@ public class EmailDtoRequest {
     private String body;
 
 }
+
