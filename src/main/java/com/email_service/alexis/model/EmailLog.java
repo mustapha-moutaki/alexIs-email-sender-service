@@ -8,7 +8,7 @@ import lombok.*;
 import java.time.Instant;
 import java.time.LocalDateTime;
 
-@Table(name = "Email_logs")
+@Table(name = "email_logs")
 @Entity
 @Getter
 @Setter
@@ -33,5 +33,8 @@ public class EmailLog {
 
     @Column(length = 2000)
     private String errorMessage;
+
+    @Builder.Default // we use Builder.Default to set the default 0 if not it will set default with null
+    private Integer retryCount = 0;
 
 }
