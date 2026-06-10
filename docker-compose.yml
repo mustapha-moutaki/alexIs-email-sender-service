@@ -1,0 +1,19 @@
+version: '3.9'
+
+services:
+  email-db:
+    image: postgres:16
+    container_name: email_db
+    environment:
+      POSTGRES_DB: email_service_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      ddl-auto: update
+    ports:
+      - "5434:5432"
+    volumes:
+      - email_db_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  email_db_data:
