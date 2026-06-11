@@ -6,13 +6,11 @@ import com.email_service.alexis.model.EmailLog;
 import com.email_service.alexis.repository.EmailLogRepository;
 import com.email_service.alexis.service.IEmailService;
 
-import jakarta.validation.constraints.Email;
+
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.mail.SimpleMailMessage;
 import org.springframework.mail.javamail.JavaMailSender;
-import org.springframework.mail.javamail.MimeMessageHelper;
-import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
